@@ -1,0 +1,11 @@
+{
+  "name": "fast-mini-program",
+  "description": "Rapidly scaffold WeChat mini program projects with uni-app + Vue 3 + Vite 5 + TypeScript + UnoCSS + uview-plus",
+  "author": {
+    "name": "huguiqi"
+  },
+  "version": "1.0.0",
+  "license": "MIT",
+  "keywords": ["wechat", "mini-program", "uni-app", "vue3", "vite", "typescript", "unocss", "uview-plus", "scaffold"],
+  "skills": ["./skills/fast-mini-program"]
+}
